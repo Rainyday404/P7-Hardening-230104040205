@@ -1,0 +1,29 @@
+{
+  "name": "UTS-WSE-23104040205",
+  "version": "1.0.0",
+  "description": "RESTful API CRUD untuk resource members (UTS Web Service Engineering)",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "dev": "nodemon src/app.js"
+  },
+  "keywords": [
+    "restful",
+    "express",
+    "node",
+    "wse"
+  ],
+  "author": "23104040205",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^4.19.2",
+    "express-rate-limit": "^8.2.1",
+    "helmet": "^8.1.0",
+    "morgan": "^1.10.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.4"
+  }
+}
